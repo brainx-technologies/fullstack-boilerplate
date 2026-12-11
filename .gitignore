@@ -20,3 +20,5 @@ Thumbs.db
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
+.code-reviews/brainx-review.md
+.claude
