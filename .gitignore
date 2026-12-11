@@ -1,0 +1,22 @@
+# Dependencies and build output (each app also has its own .gitignore)
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment files: commit only .env.example
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
