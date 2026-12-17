@@ -51,6 +51,10 @@ Because the browser only ever talks to the Vite server, there is no CORS setup i
 
 **Starting a project:** most projects need only one backend. Delete the folder you don't use and remove its scripts from the root `package.json`.
 
+## Project context for AI tools
+
+`ai-context/` is the starting project context (stack, commands, architecture, features) that aiflow's "Start from scratch" adjusts to the new app and saves as the project's first context version, so no separate analysis is needed. See [ai-context/README.md](ai-context/README.md) for the placeholders and markers. It is not part of a generated project.
+
 ## Root scripts
 
 | Script                                                           | What it does                                                                       |
@@ -76,6 +80,7 @@ frontend/            React app (see frontend/README.md)
 backend-mongo/       NestJS + MongoDB (see backend-mongo/README.md)
 backend-postgres/    NestJS + PostgreSQL (see backend-postgres/README.md)
 docs/                Backend best practices and PR checklist
+ai-context/          Starting project context for aiflow (see above)
 scripts/setup.mjs    Install and .env bootstrap
 .vscode/             Shared editor settings and recommended extensions
 .editorconfig, .gitattributes, .nvmrc
